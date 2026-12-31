@@ -1,5 +1,6 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: dapugoy-tech/barron-apartments
   branch: main
 
 media_folder: "images"
