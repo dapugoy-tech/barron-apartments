@@ -44,22 +44,33 @@ body {
 
 header {
   background: rgba(255,255,255,.97);
-  border-bottom: 1px solid #e9e8df;
+  border-bottom: 1px solid #e8e8df;
+  box-shadow: 0 4px 20px rgba(23,61,50,.05);
+  backdrop-filter: blur(12px);
 }
 
 .brand {
   color: #173d32;
-  letter-spacing: .02em;
+  letter-spacing: .035em;
+  font-weight: 800;
+  font-size: 19px;
 }
-
 .brand span {
   color: #bd9560;
 }
-
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+nav a {
+  color: #35483f;
+  font-weight: 600;
+  transition: color .2s ease;
+}
 nav a:hover {
   color: #bd9560;
 }
-
 .btn {
   border-radius: 30px;
   padding: 14px 23px;
