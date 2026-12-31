@@ -9,111 +9,174 @@
   "phoneLink": "+639052705512",
   "builtYear": "2022",
   "electricityRate": "₱19/kWh",
-  "waterRate": "₱200/person/month",
+  "waterRate": "₱150/person/month",
   "units": [
     {
-      "id": "unit-2",
+      "photos": [
+        "/images/unit-2-bedroom.jpg"
+      ],
+      "rate12": 8500,
+      "statusNote": "Available now",
       "name": "Unit 2",
-      "type": "1BR / Studio with Double Bed",
       "status": "vacant",
-      "statusNote": "Available now",
-      "rate12": 8500,
       "rate6": 9700,
+      "type": "1BR / Studio with Double Bed",
+      "id": "unit-2",
       "description": "A furnished studio-style residence with a double bed and practical everyday essentials.",
-      "features": ["Double bed with headboard, dual nightstands and wardrobe cabinet", "Adjoining private CR", "1.5HP split-type aircon, refrigerator, table and chairs", "Complimentary Wi-Fi included"],
-      "photos": ["/images/unit-2-bedroom.jpg"]
+      "features": [
+        "Double bed with headboard, dual nightstands and wardrobe cabinet",
+        "Adjoining private CR",
+        "1.5HP split-type aircon, refrigerator, table and chairs",
+        "Complimentary Wi-Fi included"
+      ]
     },
     {
-      "id": "unit-4",
-      "name": "Unit 4",
-      "type": "2-Bedroom Unit",
-      "status": "vacant",
-      "statusNote": "Available now",
+      "photos": [
+        "/images/unit-4-bedroom.jpg"
+      ],
       "rate12": 14500,
-      "rate6": 16500,
-      "description": "A two-bedroom home with air-conditioning in both bedrooms and a functional kitchenette.",
-      "features": ["Two bedrooms, each equipped with its own aircon", "Private CR and functional kitchenette", "Complimentary Wi-Fi included"],
-      "photos": ["/images/unit-4-bedroom.jpg"]
-    },
-    {
-      "id": "unit-6",
-      "name": "Unit 6",
-      "type": "1-Bedroom with Balcony",
+      "statusNote": "Available now",
+      "name": "Unit 4",
       "status": "vacant",
-      "statusNote": "Available now · Photos coming soon",
+      "rate6": 16500,
+      "type": "2-Bedroom Unit",
+      "id": "unit-4",
+      "description": "A two-bedroom home with air-conditioning in both bedrooms and a functional kitchenette.",
+      "features": [
+        "Two bedrooms, each equipped with its own aircon",
+        "Private CR and functional kitchenette",
+        "Complimentary Wi-Fi included"
+      ]
+    },
+    {
+      "photos": [],
       "rate12": 11000,
+      "statusNote": "Available now · Photos coming soon",
+      "name": "Unit 6",
+      "status": "vacant",
       "rate6": 12500,
+      "type": "1-Bedroom with Balcony",
+      "id": "unit-6",
       "description": "A one-bedroom residence with a private street-facing balcony.",
-      "features": ["Double bed and aircon", "Private street-facing balcony", "Private CR with shower, refrigerator, table and chairs", "Complimentary Wi-Fi included"],
-      "photos": []
+      "features": [
+        "Double bed and aircon",
+        "Private street-facing balcony",
+        "Private CR with shower, refrigerator, table and chairs",
+        "Complimentary Wi-Fi included"
+      ]
     },
     {
-      "id": "executive-suite",
-      "name": "3rd Floor Executive Suite",
-      "type": "2BR Executive Suite",
-      "status": "coming-soon",
-      "statusNote": "Under final preparation · Join priority waitlist",
+      "photos": [],
       "rate12": null,
+      "statusNote": "Under final preparation · Join priority waitlist",
+      "name": "3rd Floor Executive Suite",
+      "status": "coming-soon",
       "rate6": null,
+      "type": "2BR Executive Suite",
+      "id": "executive-suite",
       "description": "A spacious executive residence with a full kitchen, living room and two bedrooms.",
-      "features": ["Bedroom 1: double bed, TV, wardrobe, 1.5HP aircon, ensuite shower/toilet, washing machine and drying balcony", "Bedroom 2: two single beds, aircon and wardrobe space", "Full kitchen with oven, fridge, ceiling rangehood and storage", "Living room with 2.5HP aircon, street views and TV", "Pressurized water throughout"],
-      "photos": []
+      "features": [
+        "Bedroom 1: double bed, TV, wardrobe, 1.5HP aircon, ensuite shower/toilet, washing machine and drying balcony",
+        "Bedroom 2: two single beds, aircon and wardrobe space",
+        "Full kitchen with oven, fridge, ceiling rangehood and storage",
+        "Living room with 2.5HP aircon, street views and TV",
+        "Pressurized water throughout"
+      ]
     },
     {
-      "id": "unit-1",
-      "name": "Unit 1",
-      "type": "2-Bedroom, 2-CR Residence",
-      "status": "occupied",
-      "statusNote": "Occupied until January 2027",
+      "photos": [
+        "/images/unit-1-bedroom.jpg"
+      ],
       "rate12": 20000,
+      "statusNote": "Occupied until January 2027",
+      "name": "Unit 1",
+      "status": "occupied",
       "rate6": 23000,
+      "type": "2-Bedroom, 2-CR Residence",
+      "id": "unit-1",
       "description": "A two-bedroom residence with two bathrooms, lounge and a separate kitchen.",
-      "features": ["Bedroom 1: double bed, aircon and ensuite CR with water heater", "Bedroom 2: single bed, aircon and wardrobe rack", "Lounge: 2HP aircon, two-seat couch, TV, dining set and pedestal fan", "Kitchen with induction stove, fridge and second CR off lounge", "Small outdoor area for washing machine and clothesline"],
-      "photos": ["/images/unit-1-bedroom.jpg"]
+      "features": [
+        "Bedroom 1: double bed, aircon and ensuite CR with water heater",
+        "Bedroom 2: single bed, aircon and wardrobe rack",
+        "Lounge: 2HP aircon, two-seat couch, TV, dining set and pedestal fan",
+        "Kitchen with induction stove, fridge and second CR off lounge",
+        "Small outdoor area for washing machine and clothesline"
+      ]
     },
     {
-      "id": "unit-3",
-      "name": "Unit 3",
-      "type": "Refurbished 1BR Studio",
-      "status": "reserved",
-      "statusNote": "Reserved / unavailable until June 2027",
+      "photos": [],
       "rate12": 7500,
+      "statusNote": "Reserved / unavailable until June 2027",
+      "name": "Unit 3",
+      "status": "reserved",
       "rate6": 8700,
-      "description": "A refurbished studio with a private CR and kitchenette.",
-      "features": ["Single bed, aircon, kitchenette and private CR", "Recently refurbished bathroom vanity and kitchen cabinetry", "Complimentary Wi-Fi included"],
-      "photos": []
-    },
-    {
-      "id": "unit-5",
-      "name": "Unit 5",
-      "type": "1-Bedroom Unit",
-      "status": "occupied",
-      "statusNote": "Occupied",
-      "rate12": 10000,
-      "rate6": 11500,
-      "description": "A one-bedroom unit with essential furnishings and a private CR.",
-      "features": ["Double bed, aircon, wardrobe cabinet and refrigerator", "Private CR", "Complimentary Wi-Fi included"],
-      "photos": ["/images/unit-5-bedroom.jpg"]
-    },
-    {
-      "id": "unit-7",
-      "name": "Unit 7",
       "type": "Refurbished 1BR Studio",
-      "status": "occupied",
+      "id": "unit-3",
+      "description": "A refurbished studio with a private CR and kitchenette.",
+      "features": [
+        "Single bed, aircon, kitchenette and private CR",
+        "Recently refurbished bathroom vanity and kitchen cabinetry",
+        "Complimentary Wi-Fi included"
+      ]
+    },
+    {
+      "photos": [
+        "/images/unit-5-bedroom.jpg"
+      ],
+      "rate12": 10000,
       "statusNote": "Occupied",
+      "name": "Unit 5",
+      "status": "occupied",
+      "rate6": 11500,
+      "type": "1-Bedroom Unit",
+      "id": "unit-5",
+      "description": "A one-bedroom unit with essential furnishings and a private CR.",
+      "features": [
+        "Double bed, aircon, wardrobe cabinet and refrigerator",
+        "Private CR",
+        "Complimentary Wi-Fi included"
+      ]
+    },
+    {
+      "photos": [
+        "/images/unit-7-bedroom.jpg"
+      ],
       "rate12": 8500,
+      "statusNote": "Occupied",
+      "name": "Unit 7",
+      "status": "occupied",
       "rate6": 9750,
+      "type": "Refurbished 1BR Studio",
+      "id": "unit-7",
       "description": "A refurbished studio with a kitchenette and private CR.",
-      "features": ["Single bed, aircon, kitchenette and private CR", "Recently refurbished bathroom vanity and kitchen cabinetry", "Complimentary Wi-Fi included"],
-      "photos": ["/images/unit-7-bedroom.jpg"]
+      "features": [
+        "Single bed, aircon, kitchenette and private CR",
+        "Recently refurbished bathroom vanity and kitchen cabinetry",
+        "Complimentary Wi-Fi included"
+      ]
     }
   ],
   "amenities": [
-    {"title": "24/7 CCTV", "description": "Video surveillance coverage throughout entrances and common areas."},
-    {"title": "Individual passkey access", "description": "Personal digital passcodes for the main gate, main building door and private unit."},
-    {"title": "Fire and emergency safety", "description": "Fire extinguishers on every floor and blackout emergency stairwell lighting."},
-    {"title": "Off-street parking", "description": "Parking for up to 2 cars and 2 motorcycles, subject to availability."},
-    {"title": "Complimentary Wi-Fi", "description": "Wi-Fi included for Units 2–7 as specified in the unit details."}
+    {
+      "title": "24/7 CCTV",
+      "description": "Video surveillance coverage throughout entrances and common areas."
+    },
+    {
+      "title": "Individual passkey access",
+      "description": "Personal digital passcodes for the main gate, main building door and private unit."
+    },
+    {
+      "title": "Fire and emergency safety",
+      "description": "Fire extinguishers on every floor and blackout emergency stairwell lighting."
+    },
+    {
+      "title": "Off-street parking",
+      "description": "Parking for up to 2 cars and 2 motorcycles, subject to availability."
+    },
+    {
+      "title": "Complimentary Wi-Fi",
+      "description": "Wi-Fi included for Units 2–7 as specified in the unit details."
+    }
   ],
   "rules": [
     "Six-month or twelve-month residential lease agreements.",
@@ -123,12 +186,36 @@
     "Tenants remove household trash/food waste and deposit it at the nearby Barangay large waste disposal area."
   ],
   "landmarks": [
-    {"name": "Lapu-Lapu City Hall", "distance": "400 m", "time": "~2 mins"},
-    {"name": "Gaisano Mactan Island Mall", "distance": "600 m", "time": "~6 mins"},
-    {"name": "MEZ2 Estate", "distance": "2.0 km", "time": "~6 mins"},
-    {"name": "Savemore Markets", "distance": "2.3 km", "time": "~7 mins"},
-    {"name": "UCLM University", "distance": "3.6 km", "time": "~10 mins"},
-    {"name": "Mactan-Cebu International Airport", "distance": "3.9 km", "time": "~10 mins by taxi"}
+    {
+      "name": "Lapu-Lapu City Hall",
+      "distance": "400 m",
+      "time": "~2 mins"
+    },
+    {
+      "name": "Gaisano Mactan Island Mall",
+      "distance": "600 m",
+      "time": "~6 mins"
+    },
+    {
+      "name": "MEZ2 Estate",
+      "distance": "2.0 km",
+      "time": "~6 mins"
+    },
+    {
+      "name": "Savemore Markets",
+      "distance": "2.3 km",
+      "time": "~7 mins"
+    },
+    {
+      "name": "UCLM University",
+      "distance": "3.6 km",
+      "time": "~10 mins"
+    },
+    {
+      "name": "Mactan-Cebu International Airport",
+      "distance": "3.9 km",
+      "time": "~10 mins by taxi"
+    }
   ],
   "mapEmbedUrl": "https://www.google.com/maps?q=3008+New+Sangi+Rd,+Pajo,+Lapu-Lapu+City,+Cebu&output=embed"
 }
