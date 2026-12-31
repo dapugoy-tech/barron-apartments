@@ -1,0 +1,77 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+site_url: https://barronapartments.com
+logo_url: /images/unit-2-bedroom.jpg
+
+collections:
+  - name: "site"
+    label: "Website content"
+    files:
+      - name: "main"
+        label: "Website settings, units & rates"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - { label: "Website name", name: "siteName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Homepage headline", name: "heroTitle", widget: "string" }
+          - { label: "Homepage introduction", name: "heroDescription", widget: "text" }
+          - { label: "Full property address", name: "address", widget: "string" }
+          - { label: "Caretaker name", name: "caretakerName", widget: "string" }
+          - { label: "Phone number to display", name: "phoneDisplay", widget: "string" }
+          - { label: "Phone number for call links (international format, no spaces)", name: "phoneLink", widget: "string" }
+          - { label: "Building year", name: "builtYear", widget: "string" }
+          - { label: "Electricity rate", name: "electricityRate", widget: "string" }
+          - { label: "Water rate", name: "waterRate", widget: "string" }
+          - label: "Apartment units"
+            name: "units"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.status}}"
+            fields:
+              - { label: "Unit ID (keep unique)", name: "id", widget: "string" }
+              - { label: "Unit name", name: "name", widget: "string" }
+              - { label: "Unit type", name: "type", widget: "string" }
+              - label: "Availability status"
+                name: "status"
+                widget: "select"
+                options:
+                  - { label: "Available now", value: "vacant" }
+                  - { label: "Coming soon", value: "coming-soon" }
+                  - { label: "Occupied", value: "occupied" }
+                  - { label: "Reserved", value: "reserved" }
+              - { label: "Availability note", name: "statusNote", widget: "string", required: false }
+              - { label: "12-month lease rate (PHP)", name: "rate12", widget: "number", value_type: "int", min: 0, required: false }
+              - { label: "6-month lease rate (PHP)", name: "rate6", widget: "number", value_type: "int", min: 0, required: false }
+              - { label: "Short description", name: "description", widget: "text", required: false }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                field: { label: "Feature", name: "feature", widget: "string" }
+              - label: "Photos"
+                name: "photos"
+                widget: "list"
+                summary: "{{fields.photo}}"
+                field: { label: "Photo", name: "photo", widget: "image" }
+          - label: "Building amenities"
+            name: "amenities"
+            widget: "list"
+            fields:
+              - { label: "Amenity title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "House rules"
+            name: "rules"
+            widget: "list"
+            field: { label: "Rule", name: "rule", widget: "string" }
+          - label: "Nearby landmarks"
+            name: "landmarks"
+            widget: "list"
+            fields:
+              - { label: "Place name", name: "name", widget: "string" }
+              - { label: "Distance", name: "distance", widget: "string" }
+              - { label: "Travel time", name: "time", widget: "string" }
+          - { label: "Google Maps embed URL", name: "mapEmbedUrl", widget: "string" }
