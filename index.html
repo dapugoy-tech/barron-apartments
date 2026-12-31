@@ -69,7 +69,17 @@ nav a:hover {
   background: #bd9560;
   color: #fff;
 }
-
+.hero-actions .btn-gold {
+  padding: 17px 30px;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 8px 24px rgba(189,149,96,.35);
+  transition: transform .2s, box-shadow .2s;
+}
+.hero-actions .btn-gold:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(189,149,96,.45);
+}
 .btn-gold:hover {
   background: #a9804c;
 }
@@ -84,10 +94,12 @@ nav a:hover {
 
 .hero {
   background:
-    linear-gradient(100deg,rgba(13,39,31,.90),rgba(23,61,50,.52)),
+    linear-gradient(100deg,rgba(13,39,31,.82),rgba(23,61,50,.38)),
     url('/images/unit-2-bedroom.jpg') center/cover;
-  min-height: 560px;
-  padding: 110px 0 85px;
+  min-height: 620px;
+  padding: 120px 0 95px;
+  display: flex;
+  align-items: center;
 }
 
 .hero h1 {
