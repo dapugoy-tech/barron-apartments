@@ -283,15 +283,108 @@ nav a:hover {
   .rate strong {
     font-size: 24px;
   }
+/* BARRON APARTMENTS PHOTO GALLERY */
+.gallery-section {
+  background: #f8f6f0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  grid-template-rows: 190px 190px;
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.gallery-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #e5e0d5;
+  border-radius: 16px;
+  background: linear-gradient(145deg,#eee9df,#e2e9df);
+  color: #173d32;
+}
+
+.gallery-large {
+  grid-row: span 2;
+}
+
+.gallery-placeholder span {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.gallery-placeholder small {
+  margin-top: 8px;
+  color: #718078;
+  font-size: 13px;
+}
+
+@media(max-width:620px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 190px 145px 145px;
+    gap: 12px;
+  }
+
+  .gallery-large {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .gallery-placeholder {
+    border-radius: 12px;
+  }
+
+  .gallery-placeholder span {
+    font-size: 16px;
+  }
   </style>
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
   <div class="top">APARTMENT VIEWINGS &amp; INQUIRIES · <a href="tel:+639052705512">CALL +63 905 270 5512</a></div>
-  <header><div class="wrap nav"><a class="brand" href="#home">BARRON APARTMENTS<span>.</span></a><nav><a href="#units">Units &amp; Rates</a><a href="#amenities">Amenities</a><a href="#location">Location</a><a href="#contact">Contact</a></nav><a class="btn btn-navy" href="#contact">Book a viewing</a></div></header>
+  <header><div class="wrap nav"><a class="brand" href="#home">BARRON APARTMENTS<span>.</span></a><nav><a href="#units">Units &amp; Rates</a><a
+href="#gallery">Gallery</a><a href="#amenities">Amenities</a><a href="#location">Location</a><a href="#contact">Contact</a></nav><a class="btn btn-navy" href="#contact">Book a viewing</a></div></header>
   <main>
     <section class="hero" id="home"><div class="wrap"><div class="hero-inner"><div class="eyebrow">Pajo · Lapu-Lapu City · Built 2022</div><h1 id="hero-title">A comfortable place to call home in Pajo.</h1><p id="hero-description">Discover furnished, air-conditioned studio, one-bedroom and two-bedroom residences along New Sangi Road.</p><div class="hero-actions"><a class="btn btn-gold" href="#units">Explore available units <span>→</span></a><a class="btn btn-line" style="background:#ffffff12;border-color:#ffffff65;color:white" href="tel:+639052705512">Call the caretaker</a></div><div class="trust"><span>24/7 CCTV</span><span>Individual passkey access</span><span>Complimentary Wi-Fi on selected units</span><span>6- &amp; 12-month leases</span></div></div></div></section>
     <section class="section" id="units"><div class="wrap"><div class="section-head"><div><div class="kicker">Find your next home</div><h2 class="heading">Apartments &amp; monthly rates</h2><p class="intro">Compare the available residences and choose a lease term that suits you. Contact the caretaker to confirm current availability before visiting.</p></div><a class="btn btn-line" href="#contact">Ask about a unit ↗</a></div><div class="filters" id="filters"><button class="filter active" data-filter="all">All units</button><button class="filter" data-filter="vacant">Available now</button><button class="filter" data-filter="coming-soon">Coming soon</button><button class="filter" data-filter="occupied">Occupied / reserved</button></div><div class="grid" id="units-grid" aria-live="polite"><p>Loading apartment listings…</p></div><p class="note">Rental rates are monthly. Twelve-month lease rates and six-month lease rates are shown separately. Electricity is sub-metered; water is charged per person per month.</p></div></section>
+<section class="section gallery-section" id="gallery">
+  <div class="wrap">
+    <div class="kicker">Explore Barron Apartments</div>
+    <h2 class="heading">A closer look at your next home</h2>
+    <p class="intro">
+      Discover the spaces and comforts of Barron Apartments.
+      More property photos coming soon.
+    </p>
+
+    <div class="gallery-grid">
+      <div class="gallery-placeholder gallery-large">
+        <span>Apartment interiors</span>
+        <small>Photos coming soon</small>
+      </div>
+
+      <div class="gallery-placeholder">
+        <span>Bedrooms</span>
+        <small>Photos coming soon</small>
+      </div>
+
+      <div class="gallery-placeholder">
+        <span>Living spaces</span>
+        <small>Photos coming soon</small>
+      </div>
+
+      <div class="gallery-placeholder">
+        <span>Building exterior</span>
+        <small>Photos coming soon</small>
+      </div>
+    </div>
+  </div>
+</section>
     <section class="section alt" id="amenities"><div class="wrap"><div class="kicker">Thoughtful everyday essentials</div><h2 class="heading">Comfort, security &amp; house rules</h2><p class="intro">A practical residential setting designed for safety, quiet living and convenience.</p><div class="two" style="margin-top:28px"><div class="panel"><h3>Building features</h3><div id="amenities-list"></div></div><div class="panel"><h3>Utilities &amp; community rules</h3><div class="feature"><div class="feature-icon">₱</div><div><b>Utilities</b><p id="utilities-text"></p></div></div><ol class="rules" id="rules-list"></ol></div></div><div class="utility"><div><strong>Lease terms</strong><br><span>Choose a 6-month or 12-month residential agreement.</span></div><div><strong>Viewing by appointment</strong><br><span>Contact the on-site caretaker to arrange a visit.</span></div></div></div></section>
     <section class="section" id="location"><div class="wrap"><div class="kicker">Well connected in Pajo</div><h2 class="heading">A convenient Mactan location</h2><p class="intro" id="address-text">3008 New Sangi Rd, Pajo, Lapu-Lapu City, Cebu.</p><div class="landmarks" id="landmarks"></div><iframe class="map" id="map-frame" title="Barron Apartments location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3008+New+Sangi+Rd,+Pajo,+Lapu-Lapu+City,+Cebu&output=embed"></iframe></div></section>
     <section class="contact" id="contact"><div class="wrap"><div class="kicker">Let's arrange a visit</div><h2 class="heading">Book an in-person viewing</h2><p class="intro">All viewings and tenant inquiries are handled directly by the on-site caretaker. Send a request and the team can follow up with you.</p><div class="contact-grid"><div class="contact-card"><h3>Direct caretaker contact</h3><p id="caretaker-details">Caretaker: Chona Mancao</p><p>Phone / SMS / Viber:<br><a id="phone-link" href="tel:+639052705512">+63 905 270 5512</a></p><p id="contact-address">3008 New Sangi Rd, Pajo, Lapu-Lapu City, Cebu</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-gold" id="call-button" href="tel:+639052705512">Call now</a><a class="btn btn-line" id="sms-button" href="sms:+639052705512" style="background:transparent;color:#fff;border-color:#ffffff70">Send SMS</a></div></div><form class="form" name="viewing-request" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="viewing-request"><p style="display:none"><label>Leave this empty: <input name="bot-field"></label></p><h3>Send a viewing request</h3><p>Fields marked required must be completed.</p><label for="visitor-name">Full name *</label><input id="visitor-name" name="name" required autocomplete="name" placeholder="Your full name"><label for="visitor-contact">Mobile number / Viber / Email *</label><input id="visitor-contact" name="contact" required placeholder="How can we reach you?"><label for="unit-interest">Unit of interest *</label><select id="unit-interest" name="unit" required><option value="">Select a unit</option></select><label for="lease-term">Preferred lease term</label><select id="lease-term" name="lease"><option>12 months</option><option>6 months</option><option>Not sure yet</option></select><label for="move-date">Target move-in date &amp; preferred viewing time</label><input id="move-date" name="move_in_and_viewing" placeholder="e.g. 15 February, afternoon"><label for="message">Additional message</label><textarea id="message" name="message" placeholder="Any questions or details for the caretaker?"></textarea><button class="btn btn-gold" type="submit">Submit viewing request →</button></form></div></div></section>
