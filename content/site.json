@@ -156,7 +156,14 @@
       ]
     }
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "image": "/images/1000010342.jpg"
+    },
+    {
+      "image": "/images/unit-2-bedroom.jpg"
+    }
+  ],
   "amenities": [
     {
       "title": "24/7 CCTV",
