@@ -421,6 +421,16 @@ href="#gallery">Gallery</a><a href="#amenities">Amenities</a><a href="#location"
         document.getElementById('utilities-text').textContent=`Electricity: ${siteData.electricityRate}. Water: ${siteData.waterRate}. Complimentary Wi-Fi is included for applicable units as described in each listing.`;
         document.getElementById('map-frame').src=siteData.mapEmbedUrl;
         document.getElementById('units-grid').innerHTML=siteData.units.map(unitCard).join('');
+const galleryItems = (siteData.gallery || []).filter(item => item.image);
+
+if (galleryItems.length) {
+  document.getElementById('gallery-grid').innerHTML = galleryItems.map(item => `
+    <figure class="gallery-photo">
+      <img src="${item.image}" alt="${item.caption || 'Barron Apartments gallery photo'}" loading="lazy">
+      ${item.caption ? `<figcaption>${item.caption}</figcaption>` : ''}
+    </figure>
+  `).join('');
+}
         document.getElementById('amenities-list').innerHTML=siteData.amenities.map((a,i)=>`<div class="feature"><div class="feature-icon">${['⌂','⌑','＋','▣','⌁'][i%5]}</div><div><b>${a.title}</b><p>${a.description}</p></div></div>`).join('');
         document.getElementById('rules-list').innerHTML=siteData.rules.map(x=>`<li>${x}</li>`).join('');
         document.getElementById('landmarks').innerHTML=siteData.landmarks.map(x=>`<div class="landmark"><b>${x.name}</b><span>${x.distance} · ${x.time}</span></div>`).join('');
