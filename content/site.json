@@ -158,10 +158,12 @@
   ],
   "gallery": [
     {
-      "image": "/images/1000010342.jpg"
+      "image": "/images/1000010342.jpg",
+      "caption": "Interior"
     },
     {
-      "image": "/images/unit-2-bedroom.jpg"
+      "image": "/images/unit-2-bedroom.jpg",
+      "caption": "Bedrooms"
     }
   ],
   "amenities": [
